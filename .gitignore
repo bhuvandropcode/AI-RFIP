@@ -1,0 +1,16 @@
+# Python virtual environment
+.venv/
+
+# Environment variables and secrets
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Machine learning experiment artifacts
+mlruns/
+
+# Large datasets
+*.parquet
+*.csv
